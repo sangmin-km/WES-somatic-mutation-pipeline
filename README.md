@@ -6,7 +6,8 @@ GATK Best Practices 기반 WES Somatic Mutation 분석 파이프라인 — HCC13
 
 ## 개요
 
-유방암 세포주(HCC1395)의 WES(Whole Exome Sequencing) 데이터를 활용해 somatic mutation 탐지 파이프라인을 직접 구축하고, TCGA-BRCA 코호트(10,295명)와 비교 분석한 개인 실습 프로젝트.
+유방암 세포주(HCC1395)의 WES(Whole Exome Sequencing) 데이터를 활용해 somatic mutation 탐지 파이프라인을 구축하고, 
+TCGA-BRCA 코호트와 비교 분석한 개인 실습 프로젝트
 
 NGS 분석 3단계 구조(Primary → Secondary → Tertiary)를 따랐으며, GATK Best Practices를 기준으로 구성
 
